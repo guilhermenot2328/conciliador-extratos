@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AuditFile xmlns="urn:OECD:StandardAuditFile-Tax:PT_1.04_01">
+  <Header>
+    <AuditFileVersion>1.04_01</AuditFileVersion>
+    <CompanyID>519834020</CompanyID>
+    <TaxRegistrationNumber>519834020</TaxRegistrationNumber>
+    <TaxAccountingBasis>F</TaxAccountingBasis>
+    <CompanyName>Pastelaria Aurora, Lda.</CompanyName>
+    <FiscalYear>2026</FiscalYear>
+    <StartDate>2026-11-01</StartDate>
+    <EndDate>2026-11-30</EndDate>
+    <CurrencyCode>EUR</CurrencyCode>
+    <ProductCompanyTaxID>999999990</ProductCompanyTaxID>
+    <SoftwareCertificateNumber>0</SoftwareCertificateNumber>
+    <ProductID>Exemplo/Demo</ProductID>
+    <ProductVersion>1.0</ProductVersion>
+  </Header>
+  <MasterFiles>
+    <Customer>
+      <CustomerID>CAFE</CustomerID>
+      <CustomerTaxID>513066543</CustomerTaxID>
+      <CompanyName>Café Central da Sé, Lda.</CompanyName>
+    </Customer>
+    <Customer>
+      <CustomerID>CATERING</CustomerID>
+      <CustomerTaxID>517405288</CustomerTaxID>
+      <CompanyName>Catering Sabores do Tejo, Lda.</CompanyName>
+    </Customer>
+    <Customer>
+      <CustomerID>COLEGIO</CustomerID>
+      <CustomerTaxID>508913462</CustomerTaxID>
+      <CompanyName>Colégio Monte Verde, Lda.</CompanyName>
+    </Customer>
+    <Customer>
+      <CustomerID>LAGAR</CustomerID>
+      <CustomerTaxID>516228730</CustomerTaxID>
+      <CompanyName>Restaurante O Lagar, Lda.</CompanyName>
+    </Customer>
+    <Customer>
+      <CustomerID>MIRADOURO</CustomerID>
+      <CustomerTaxID>514771208</CustomerTaxID>
+      <CompanyName>Hotel Miradouro, Lda.</CompanyName>
+    </Customer>
+  </MasterFiles>
+  <SourceDocuments>
+    <SalesInvoices>
+      <NumberOfEntries>9</NumberOfEntries>
+      <Invoice>
+        <InvoiceNo>FT 2026/118</InvoiceNo>
+        <DocumentStatus>
+          <InvoiceStatus>N</InvoiceStatus>
+        </DocumentStatus>
+        <InvoiceDate>2026-11-03</InvoiceDate>
+        <InvoiceType>FT</InvoiceType>
+        <CustomerID>MIRADOURO</CustomerID>
+        <DocumentTotals>
+          <TaxPayable>230.00</TaxPayable>
+          <NetTotal>1000.00</NetTotal>
+          <GrossTotal>1230.00</GrossTotal>
+        </DocumentTotals>
+      </Invoice>
+      <Invoice>
+        <InvoiceNo>FT 2026/119</InvoiceNo>
+        <DocumentStatus>
+          <InvoiceStatus>N</InvoiceStatus>
+        </DocumentStatus>
+        <InvoiceDate>2026-11-04</InvoiceDate>
+        <InvoiceType>FT</InvoiceType>
+        <CustomerID>CAFE</CustomerID>
+        <DocumentTotals>
+          <TaxPayable>90.91</TaxPayable>
+          <NetTotal>395.24</NetTotal>
+          <GrossTotal>486.15</GrossTotal>
+        </DocumentTotals>
+      </Invoice>
+      <Invoice>
+        <InvoiceNo>FT 2026/120</InvoiceNo>
+        <DocumentStatus>
+          <InvoiceStatus>N</InvoiceStatus>
+        </DocumentStatus>
+        <InvoiceDate>2026-11-05</InvoiceDate>
+        <InvoiceType>FT</InvoiceType>
+        <CustomerID>LAGAR</CustomerID>
+        <DocumentTotals>
+          <TaxPayable>460.00</TaxPayable>
+          <NetTotal>2000.00</NetTotal>
+          <GrossTotal>2460.00</GrossTotal>
+        </DocumentTotals>
+      </Invoice>
+      <Invoice>
+        <InvoiceNo>FT 2026/121</InvoiceNo>
+        <DocumentStatus>
+          <InvoiceStatus>N</InvoiceStatus>
+        </DocumentStatus>
+        <InvoiceDate>2026-11-10</InvoiceDate>
+        <InvoiceType>FT</InvoiceType>
+        <CustomerID>COLEGIO</CustomerID>
+        <DocumentTotals>
+          <TaxPayable>58.42</TaxPayable>
+          <NetTotal>253.98</NetTotal>
+          <GrossTotal>312.40</GrossTotal>
+        </DocumentTotals>
+      </Invoice>
+      <Invoice>
+        <InvoiceNo>FT 2026/122</InvoiceNo>
+        <DocumentStatus>
+          <InvoiceStatus>N</InvoiceStatus>
+        </DocumentStatus>
+        <InvoiceDate>2026-11-12</InvoiceDate>
+        <InvoiceType>FT</InvoiceType>
+        <CustomerID>COLEGIO</CustomerID>
+        <DocumentTotals>
+          <TaxPayable>35.08</TaxPayable>
+          <NetTotal>152.52</NetTotal>
+          <GrossTotal>187.60</GrossTotal>
+        </DocumentTotals>
+      </Invoice>
+      <Invoice>
+        <InvoiceNo>FT 2026/123</InvoiceNo>
+        <DocumentStatus>
+          <InvoiceStatus>N</InvoiceStatus>
+        </DocumentStatus>
+        <InvoiceDate>2026-11-17</InvoiceDate>
+        <InvoiceType>FT</InvoiceType>
+        <CustomerID>MIRADOURO</CustomerID>
+        <DocumentTotals>
+          <TaxPayable>206.50</TaxPayable>
+          <NetTotal>897.80</NetTotal>
+          <GrossTotal>1104.30</GrossTotal>
+        </DocumentTotals>
+      </Invoice>
+      <Invoice>
+        <InvoiceNo>FT 2026/124</InvoiceNo>
+        <DocumentStatus>
+          <InvoiceStatus>N</InvoiceStatus>
+        </DocumentStatus>
+        <InvoiceDate>2026-11-20</InvoiceDate>
+        <InvoiceType>FT</InvoiceType>
+        <CustomerID>CATERING</CustomerID>
+        <DocumentTotals>
+          <TaxPayable>139.31</TaxPayable>
+          <NetTotal>605.69</NetTotal>
+          <GrossTotal>745.00</GrossTotal>
+        </DocumentTotals>
+      </Invoice>
+      <Invoice>
+        <InvoiceNo>FT 2026/125</InvoiceNo>
+        <DocumentStatus>
+          <InvoiceStatus>N</InvoiceStatus>
+        </DocumentStatus>
+        <InvoiceDate>2026-11-24</InvoiceDate>
+        <InvoiceType>FT</InvoiceType>
+        <CustomerID>CAFE</CustomerID>
+        <DocumentTotals>
+          <TaxPayable>17.25</TaxPayable>
+          <NetTotal>75.00</NetTotal>
+          <GrossTotal>92.25</GrossTotal>
+        </DocumentTotals>
+      </Invoice>
+      <Invoice>
+        <InvoiceNo>FT 2026/117</InvoiceNo>
+        <DocumentStatus>
+          <InvoiceStatus>A</InvoiceStatus>
+        </DocumentStatus>
+        <InvoiceDate>2026-11-02</InvoiceDate>
+        <InvoiceType>FT</InvoiceType>
+        <CustomerID>LAGAR</CustomerID>
+        <DocumentTotals>
+          <TaxPayable>18.51</TaxPayable>
+          <NetTotal>80.49</NetTotal>
+          <GrossTotal>99.00</GrossTotal>
+        </DocumentTotals>
+      </Invoice>
+    </SalesInvoices>
+  </SourceDocuments>
+</AuditFile>

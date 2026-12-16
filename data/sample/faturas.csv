@@ -1,0 +1,16 @@
+numero;tipo;data;vencimento;contraparte;nif_contraparte;total
+FT 2026/118;emitida;2026-11-03;2026-12-03;Hotel Miradouro, Lda.;514771208;1.230,00
+FT 2026/119;emitida;2026-11-04;2026-12-04;Café Central da Sé, Lda.;513066543;486,15
+FT 2026/120;emitida;2026-11-05;2026-12-05;Restaurante O Lagar, Lda.;516228730;2.460,00
+FT 2026/121;emitida;2026-11-10;2026-12-10;Colégio Monte Verde, Lda.;508913462;312,40
+FT 2026/122;emitida;2026-11-12;2026-12-12;Colégio Monte Verde, Lda.;508913462;187,60
+FT 2026/123;emitida;2026-11-17;2026-12-02;Hotel Miradouro, Lda.;514771208;1.104,30
+FT 2026/124;emitida;2026-11-20;2026-12-20;Catering Sabores do Tejo, Lda.;517405288;745,00
+FT 2026/125;emitida;2026-11-24;2026-11-24;Café Central da Sé, Lda.;513066543;92,25
+FTA 2026/3381;recebida;2026-11-02;2026-12-02;Moagem Ribeiro & Filhos, S.A.;503164798;1.845,60
+FT M/4410;recebida;2026-11-06;2026-11-21;Lacticínios Serra Verde, Lda.;507522613;637,82
+FR 2026/55102;recebida;2026-10-25;2026-11-24;Rede Viva Comunicações, S.A.;506388140;49,99
+FR 2026/60118;recebida;2026-11-25;2026-12-25;Rede Viva Comunicações, S.A.;506388140;49,99
+FAC 2026/91877;recebida;2026-11-12;2026-12-02;Energia Atlântica, S.A.;509441025;283,41
+FS 0981/22871;recebida;2026-11-15;2026-11-15;Hipermercado Grande Vale, S.A.;502177357;34,17
+FT G/2210;recebida;2026-11-19;2026-12-19;Gráfica Luz do Dia, Lda.;511290845;421,20
